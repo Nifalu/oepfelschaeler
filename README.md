@@ -108,8 +108,7 @@ Quick Actions show macOS notifications on completion — no silent failures.
 ## Uninstall
 
 ```bash
-cd opfelschaeler
-./uninstall.sh
+~/.opfelschaeler/uninstall.sh
 ```
 
 Or just delete `~/.opfelschaeler/` and the workflows from `~/Library/Services/`.

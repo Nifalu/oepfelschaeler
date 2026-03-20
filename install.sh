@@ -19,6 +19,10 @@ mkdir -p "$INSTALL_DIR/scripts"
 cp "$SCRIPTS_SRC"/*.sh "$INSTALL_DIR/scripts/"
 chmod +x "$INSTALL_DIR/scripts/"*.sh
 
+# Copy uninstaller
+cp "$SCRIPT_DIR/uninstall.sh" "$INSTALL_DIR/uninstall.sh"
+chmod +x "$INSTALL_DIR/uninstall.sh"
+
 # Install Quick Actions
 echo "Installing Quick Actions to $SERVICES_DIR/ ..."
 mkdir -p "$SERVICES_DIR"
@@ -55,8 +59,9 @@ fi
 echo ""
 echo "Done! Öpfelschäler is installed."
 echo ""
-echo "CLI usage:   ~/.opfelschaeler/scripts/clean-zip.sh <folder>"
+echo "CLI usage:    ~/.opfelschaeler/scripts/clean-zip.sh <folder>"
 echo "Quick Actions: Right-click in Finder → Quick Actions → Öpfelschäler ..."
+echo "Uninstall:     ~/.opfelschaeler/uninstall.sh"
 echo ""
 echo "⚠️  Enable Quick Actions: System Settings → General → Login Items & Extensions → Finder"
 echo "   Toggle on the Öpfelschäler actions, then they'll appear in Finder's right-click menu."
